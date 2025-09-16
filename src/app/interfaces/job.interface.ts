@@ -1,4 +1,4 @@
-type ISODateString = string;
+type ISODateString = number;
 
 export interface Job {
     by: string;

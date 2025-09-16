@@ -1,2 +1,11 @@
 <h1>Job Postings</h1>
-<input [formControl]="input">
+@for (job of jobs; track job.id) {
+<div>
+  <h3>{{job.title}}</h3>
+  <div>{{job.by}} | {{job.postedOn | date: 'short'}}</div>
+</div>
+} @empty {
+<div>No jobs available</div>
+}
+
+<button (click)="loadMoreJobs()">Load</button>
